@@ -5,7 +5,7 @@
 <p align="center"><sub>&#9654; This profile is a live notebook. <b>Click a cell to run it.</b></sub></p>
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/run-2.svg?v=6" width="95%" alt="Run cell 2: training history" /></summary>
+<summary><picture><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/run-2.svg?v=6" width="95%" alt="Run cell 2: training history" /></picture></summary>
 <br>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/out-2.svg?v=6" width="100%" alt="Training curve: 23 projects, 2 AI internships, 2 thesis projects, BUILD Hackathon 2026 winner" /></p>
@@ -13,7 +13,7 @@
 </details>
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/run-3.svg?v=6" width="95%" alt="Run cell 3: embedding space of my skills" /></summary>
+<summary><picture><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/run-3.svg?v=6" width="95%" alt="Run cell 3: embedding space of my skills" /></picture></summary>
 <br>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/out-3.svg?v=6" width="100%" alt="t-SNE map of my skills. ML &amp; AI: Python, scikit-learn, XGBoost, TensorFlow, SHAP, LLM agents; Data: SQL, Snowflake, dbt, Pandas, Streamlit; Cloud &amp; DevOps: AWS, Terraform, Kubernetes, Docker, GitHub Actions; Web &amp; apps: TypeScript, Next.js, FastAPI, Flutter, n8n" /></p>
@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/run-4.svg?v=6" width="95%" alt="Run cell 4: deployed projects" /></summary>
+<summary><picture><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/run-4.svg?v=6" width="95%" alt="Run cell 4: deployed projects" /></picture></summary>
 <br>
 
 <p align="center">
@@ -39,7 +39,7 @@
 </p>
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/path-recruiter.svg?v=6" width="95%" alt="I'm a recruiter: Impact, experience and how to reach me" /></summary>
+<summary><picture><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/path-recruiter.svg?v=6" width="95%" alt="I'm a recruiter: Impact, experience and how to reach me" /></picture></summary>
 <br>
 
 > **AI/ML Researcher & Software Engineer.** I turn data into AI and software people can rely on.
@@ -54,7 +54,7 @@
 </details>
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/path-researcher.svg?v=6" width="95%" alt="I'm a researcher: My thesis, methods and research toolkit" /></summary>
+<summary><picture><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/path-researcher.svg?v=6" width="95%" alt="I'm a researcher: My thesis, methods and research toolkit" /></picture></summary>
 <br>
 
 **TrustFed (M.Sc. thesis)**
@@ -68,7 +68,7 @@ Privacy-preserving federated learning for diabetes prediction: FedAvg across hos
 </details>
 
 <details>
-<summary><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/path-developer.svg?v=6" width="95%" alt="I'm a developer: Code, live demos and the stack behind them" /></summary>
+<summary><picture><img src="https://raw.githubusercontent.com/Pujitha-pitta/Pujitha-pitta/6ad7f1540559047f8b04d28153cde23bbc6afaa4/assets/path-developer.svg?v=6" width="95%" alt="I'm a developer: Code, live demos and the stack behind them" /></picture></summary>
 <br>
 
 | Repo | What it does | Try it |
