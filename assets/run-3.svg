@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img">
+<defs><linearGradient id="barg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a594ff"/><stop offset="1" stop-color="#3ee6b0"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern><clipPath id="clip"><rect width="900" height="64" rx="14"/></clipPath></defs>
+<style>
+  text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'SF Mono', Menlo, monospace; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes type { from { transform: translateX(0); } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  @keyframes ring { from { opacity: .9; transform: scale(1); } to { opacity: 0; transform: scale(1.35, 1.8); } }
+  .fu { animation: fadeUp .6s ease-out both; }
+  .fi { animation: fadeIn .6s ease-out both; }
+  .cursor { animation: blink 1s step-end infinite; }
+  .pulse { animation: pulse 1.6s ease-in-out infinite; }
+  .ring { transform-box: fill-box; transform-origin: center; animation: ring 1.8s ease-out infinite; }
+  .bar { transform-box: fill-box; transform-origin: left center; animation: grow 1s ease-out both; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.tc3 { animation: type 1.60s steps(44) 0.2s both; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#clip)"><rect width="900" height="64" fill="#121a26"/><rect width="5" height="64" fill="#5b6678"/></g><rect x=".5" y=".5" width="899" height="63" rx="14" fill="none" stroke="#223047"/><text class="mono" x="24" y="39" font-size="13" fill="#a594ff">In [3]:</text><text class="mono" x="98" y="39" font-size="15" xml:space="preserve"><tspan fill="#eef2f7">emb</tspan><tspan fill="#8b97a8"> </tspan><tspan fill="#8b97a8">=</tspan><tspan fill="#8b97a8"> </tspan><tspan fill="#3ee6b0">TSNE</tspan><tspan fill="#8b97a8">(</tspan><tspan fill="#eef2f7">perplexity</tspan><tspan fill="#8b97a8">=</tspan><tspan fill="#ff6b9a">5</tspan><tspan fill="#8b97a8">)</tspan><tspan fill="#8b97a8">.</tspan><tspan fill="#eef2f7">fit</tspan><tspan fill="#8b97a8">(</tspan><tspan fill="#eef2f7">pujitha</tspan><tspan fill="#8b97a8">.</tspan><tspan fill="#eef2f7">skills</tspan><tspan fill="#8b97a8">)</tspan></text><rect class="tc3" x="96" y="18" width="392" height="30" fill="#121a26" transform="translate(392 0)"/><text class="mono" x="780" y="44" text-anchor="end" font-size="12" fill="#5b6678">map of my skills</text><rect class="ring" x="820.5" y="17" width="60" height="30" rx="15" fill="none" stroke="#3ee6b0" stroke-width="1.5"/><rect x="820.5" y="17" width="60" height="30" rx="15" fill="#3ee6b0" fill-opacity=".12" stroke="#3ee6b0"/><path d="M833.5 26 l9 6 -9 6z" fill="#3ee6b0"/><text x="848.5" y="37" font-size="14" font-weight="700" fill="#3ee6b0">Run</text>
+</svg>
